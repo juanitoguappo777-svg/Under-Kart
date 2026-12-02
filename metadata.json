@@ -1,0 +1,6 @@
+{
+  "name": "Kart Atardecer",
+  "description": "Gran premio de 3 vueltas al sol de las 7 de la tarde. Elige tu montura y compite contra cinco rivales en un circuito arcade 3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
